@@ -95,4 +95,3 @@ Target file: `My Locked PDF1.pdf`
 
 ---
 
-*Optional modules (AI-assisted Hexstrike MCP lab, Mediroza Hospital lab) were not attempted — only the two Essential modules are required for Week 3.*
